@@ -1,0 +1,6 @@
+{
+  "name": "Swim Delay Timer",
+  "description": "Delayed start stopwatch specially designed for swimmers and athletes to set a starting delay before the stopwatch begins counting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
